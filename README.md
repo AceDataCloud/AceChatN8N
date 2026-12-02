@@ -19,7 +19,7 @@ Search for **Ace Data Cloud Chat Model** in the node picker after installation. 
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen).
-2. Open **General application** and copy its API key, or choose **Manage Keys → Create** for a separate n8n key.
+2. Find **General application**. If no key is shown on the card, select **Create API Key** first. Then copy its API key, or choose **Manage Keys → Create** for a separate n8n key.
 3. Check AI Chat access, the current `gpt-4.1-mini` price and your balance. If **Allowed APIs** is enabled, include `/v1/chat/completions`. Include the read-only `/v1/models` route for the credential test and native Model dropdown.
 
 ![Copy a key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/KlingDify/d09e7c0201532a012388a277ce3cc42d2e0716c7/_assets/tutorial/get-api-key-en.png)
